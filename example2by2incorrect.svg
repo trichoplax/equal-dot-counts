@@ -1,0 +1,29 @@
+<svg version="1.1"
+    width="800"
+    height="800"
+    xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <pattern patternUnits="userSpaceOnUse" x="0" y="0" width="400" height="400" id="grid">
+            <rect x="0" y="0" width="400" height="400" fill="none" stroke="grey"  stroke-width="12"/>
+        </pattern>
+        <g id="single-curve">
+            <path d="M 200 400 a 200 200 0 0 1 200 -200" fill="none" stroke="#44b0df" stroke-width="45" />
+            <path d="M 200 400 a 200 200 0 0 1 200 -200" fill="none" stroke="white" stroke-width="15" />
+        </g>
+        <g id="single-dot">
+            <circle cx="100" cy="100" r="20" fill="none" stroke="#aa55bb" stroke-width="15" />
+        </g>
+        <g id="four-dots-and-curve">
+            <use href="#single-dot" />
+            <use href="#single-dot" x="200" />
+            <use href="#single-dot" y="200" />
+            <use href="#single-dot" x="200" y="200" />
+            <use href="#single-curve" />
+        </g>
+    </defs>
+    <rect x="0" y="0" width="800" height="800" fill="url(#grid)" />
+    <use href="#four-dots-and-curve" />
+    <use href="#four-dots-and-curve" x="400" transform="rotate(90,600,200)" />
+    <use href="#four-dots-and-curve" y="400" transform="rotate(270,200,600)" />
+    <use href="#four-dots-and-curve" x="400" y="400" transform="rotate(180,600,600)" />
+</svg>
